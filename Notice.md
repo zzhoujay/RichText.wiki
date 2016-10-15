@@ -1,5 +1,6 @@
 # 注意
 
+* 当TextView从window Detach时会自动停止所有任务，如有必要可手动调用cancel取消任务
 * gif图片播放在API12以下需要手动调用recycler，不然直到应用退出gif图片都会一直刷新
 * 目前只能自动通过src的后缀识别是否为gif图，可以通过设置ImageFixCallback对某个特点的图片设置为GIF
 ，例如：`holder.setImageType(ImageHolder.GIF)`

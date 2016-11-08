@@ -29,7 +29,7 @@ RichText
        .from(text) // 数据源
        .type(RichText.TYPE_MARKDOWN) // 数据格式,不设置默认是Html,使用fromMarkdown的默认是Markdown格式
        .autoFix(true) // 是否自动修复，默认true
-       //.async(true) // 是否异步，默认false
+       //.async(true)  已取消异步的接口，交给调用者自己处理
        .fix(imageFixCallback) // 设置自定义修复图片宽高
        .noImage(true) // 不显示并且不加载图片
        .clickable(true) // 是否可点击，默认只有设置了点击监听才可点击

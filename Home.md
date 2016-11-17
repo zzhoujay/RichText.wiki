@@ -45,10 +45,12 @@ RichText
 
 # 其它
 
-### [点击事件相关](https://github.com/zzhoujay/RichText/wiki/About-Click)
+### [点击事件](https://github.com/zzhoujay/RichText/wiki/About-Click)
 
 ### [ImageHolder](https://github.com/zzhoujay/RichText/wiki/ImageHolder)
 
-### [自定义修复图片](https://github.com/zzhoujay/RichText/wiki/Manual-fix)
+### [LinkHolder](https://github.com/zzhoujay/RichText/wiki/LinkHolder)
+
+### [手动修复](https://github.com/zzhoujay/RichText/wiki/Manual-fix)
 
 ### [注意事项](https://github.com/zzhoujay/RichText/wiki/Notice)

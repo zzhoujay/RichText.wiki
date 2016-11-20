@@ -33,6 +33,7 @@ RichText
        .fix(imageFixCallback) // 设置自定义修复图片宽高
        .fixLink(linkFixCallback) // 设置链接自定义回调
        .noImage(true) // 不显示并且不加载图片
+       .resetSize(false) // 默认false，是否忽略img标签中的宽高尺寸（只在img标签中存在宽高时才有效）
        .clickable(true) // 是否可点击，默认只有设置了点击监听才可点击
        .imageClick(onImageClickListener) // 设置图片点击回调
        .imageLongClick(onImageLongClickListener) // 设置图片长按回调

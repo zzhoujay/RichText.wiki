@@ -61,12 +61,16 @@ RichText.clear(activity);
 
 # 其它
 
-### [点击事件](https://github.com/zzhoujay/RichText/wiki/About-Click)
+### [点击事件](https://github.com/zzhoujay/RichText/wiki/点击事件)
 
 ### [ImageHolder](https://github.com/zzhoujay/RichText/wiki/ImageHolder)
 
 ### [LinkHolder](https://github.com/zzhoujay/RichText/wiki/LinkHolder)
 
-### [手动修复](https://github.com/zzhoujay/RichText/wiki/Manual-fix)
+### [手动修复图片](https://github.com/zzhoujay/RichText/wiki/手动修复图片)
 
-### [注意事项](https://github.com/zzhoujay/RichText/wiki/Notice)
+### [手动修复链接](https://github.com/zzhoujay/RichText/wiki/手动修复链接)
+
+### [自定义图片加载器](https://github.com/zzhoujay/RichText/wiki/自定义图片加载器)
+
+### [注意事项](https://github.com/zzhoujay/RichText/wiki/注意事项)

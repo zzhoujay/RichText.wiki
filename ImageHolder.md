@@ -15,8 +15,6 @@ ImageHolder是在设置了ImageFixCallback后回调方法中的一个参数,代�
 * `scale` : 缩放倍数，默认为1，和width、height一起决定holder的最终宽高
 * `maxWidth`: 图片最大宽度，默认为TextView内容宽度，在SIZE_READY回调中进行设置
 * `maxHeight`: 图片最大高度，默认为Integer.MAX_VALUE，加载后的图片的大小将不超过设定的值（图片的大小指的是图片原始尺寸大小，不是最终显示大小，最终显示大小由READY回调的width、height和autoFix共同决定）
-* `imageWidth`: 图片的实际宽度
-* `imageHeight`: 图片的实际高度
 * `imageState` : 当前图片加载状态，每次imageFixCallback被调用state都不一样
      * INIT: 初始化加载，可以设置图片宽高给Glide
      * LOADING: 加载中，设置placeholder图片的宽高
@@ -24,9 +22,6 @@ ImageHolder是在设置了ImageFixCallback后回调方法中的一个参数,代�
      * FAILED: 加载失败，设置加载失败的图片的宽高
      * SIZE_READY: 图片尺寸获取完毕（尚未加载到内存），这个是时候给holder设置maxWidth和maxHeight对图片进行相应的缩放
 
-## 注意
-
-`imageWidth`、`imageHeight`、`imageState`属性由RichText设置，开发者获取
 
 其中的一些属性需要图片加载器的支持
 

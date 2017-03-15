@@ -44,6 +44,7 @@ RichText
        .cache(cacheType) // 缓存类型，默认为Cache.LAYOUT（不缓存图片，只缓存图片大小信息和文本样式信息）
        .imageGetter(yourImageGetter) // 设置图片加载器，默认为DefaultImageGetter，使用okhttp实现
        .bind(tag) // 绑定richText对象到某个object上，方便后面的清理
+       .done(callback) // 解析完成回调
        .into(textView); // 设置目标TextView
 ```
 

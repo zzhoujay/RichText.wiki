@@ -29,7 +29,13 @@ RichText
        .from(text) // 数据源
        .type(RichText.TYPE_MARKDOWN) // 数据格式,不设置默认是Html,使用fromMarkdown的默认是Markdown格式
        .autoFix(true) // 是否自动修复，默认true
-       //.async(true)  已取消异步的接口，交给调用者自己处理
+       .autoPlay(true) // gif图片是否自动播放
+       .showBorder(true) // 是否显示图片边框
+       .borderColor(Color.RED) // 图片边框颜色
+       .borderSize(10) // 边框尺寸
+       .borderRadius(50) // 图片边框圆角弧度
+       .scaleType(ImageHolder.ScaleType.FIT_CENTER) // 图片缩放方式
+       .size(ImageHolder.MATCH_PARENT, ImageHolder.WRAP_CONTENT) // 图片占位区域的宽高
        .fix(imageFixCallback) // 设置自定义修复图片宽高
        .fixLink(linkFixCallback) // 设置链接自定义回调
        .noImage(true) // 不显示并且不加载图片
@@ -60,6 +66,8 @@ RichText.from(text).bind(activity).into(textView);
 RichText.clear(activity);
 ```
 
+在应用退出时调用`RichText.recycle()`
+
 # 其它
 
 ### [点击事件](https://github.com/zzhoujay/RichText/wiki/点击事件)
@@ -67,6 +75,8 @@ RichText.clear(activity);
 ### [ImageHolder](https://github.com/zzhoujay/RichText/wiki/ImageHolder)
 
 ### [LinkHolder](https://github.com/zzhoujay/RichText/wiki/LinkHolder)
+
+### [图片缩放](https://github.com/zzhoujay/RichText/wiki/ImageScaleType)
 
 ### [手动修复图片](https://github.com/zzhoujay/RichText/wiki/手动修复图片)
 

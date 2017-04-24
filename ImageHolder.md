@@ -7,14 +7,11 @@ ImageHolder是在设置了ImageFixCallback后回调方法中的一个参数,代�
 * `width` : holder宽度
 * `height` : holder高度
 * `scaleType` : 缩放方式
-* `imageType` : 图片类型,JPG/PNG
 * `autoFix` : 自动修复宽高
 * `autoPlay` : 自动播放Gif图,在图片类型是Gif时有效
 * `autoStop` : 自动停止Gif图片的播放,在图片是Gif时有效
 * `show` : 是否显示
-* `scale` : 缩放倍数，默认为1，和width、height一起决定holder的最终宽高
-* `maxWidth`: 图片最大宽度，默认为TextView内容宽度，在SIZE_READY回调中进行设置
-* `maxHeight`: 图片最大高度，默认为Integer.MAX_VALUE，加载后的图片的大小将不超过设定的值（图片的大小指的是图片原始尺寸大小，不是最终显示大小，最终显示大小由READY回调的width、height和autoFix共同决定）
+* `borderHolder` : 关于边框的一些信息
 * `imageState` : 当前图片加载状态，每次imageFixCallback被调用state都不一样
      * INIT: 初始化加载，可以设置图片宽高给Glide
      * LOADING: 加载中，设置placeholder图片的宽高

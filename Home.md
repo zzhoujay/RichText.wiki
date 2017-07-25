@@ -68,6 +68,8 @@ RichText.clear(activity);
 
 在应用退出时调用`RichText.recycle()`
 
+[RichText参数详细介绍](https://github.com/zzhoujay/RichText/wiki/参数介绍)
+
 # 其它
 
 ### [点击事件](https://github.com/zzhoujay/RichText/wiki/点击事件)
@@ -78,9 +80,9 @@ RichText.clear(activity);
 
 ### [图片缩放](https://github.com/zzhoujay/RichText/wiki/ImageScaleType)
 
-### [手动修复图片](https://github.com/zzhoujay/RichText/wiki/手动修复图片)
+### [手动调整图片](https://github.com/zzhoujay/RichText/wiki/手动调整图片)
 
-### [手动修复链接](https://github.com/zzhoujay/RichText/wiki/手动修复链接)
+### [手动调整链接](https://github.com/zzhoujay/RichText/wiki/手动调整链接)
 
 ### [自定义图片加载器](https://github.com/zzhoujay/RichText/wiki/自定义图片加载器)
 

@@ -69,9 +69,9 @@ RichText.clear(activity);
 
 在应用退出时调用`RichText.recycle()`
 
-[RichText参数详细介绍](https://github.com/zzhoujay/RichText/wiki/参数介绍)
-
 # 其它
+
+### [RichText参数详细介绍](https://github.com/zzhoujay/RichText/wiki/参数介绍)
 
 ### [点击事件](https://github.com/zzhoujay/RichText/wiki/点击事件)
 

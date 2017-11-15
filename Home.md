@@ -88,3 +88,5 @@ RichText.clear(activity);
 ### [自定义图片加载器](https://github.com/zzhoujay/RichText/wiki/自定义图片加载器)
 
 ### [注意事项](https://github.com/zzhoujay/RichText/wiki/注意事项)
+
+### [已知问题](https://github.com/zzhoujay/RichText/wiki/已知问题)

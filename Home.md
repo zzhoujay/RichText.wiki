@@ -49,6 +49,7 @@ RichText
        .error(errorImage) // 设置加载失败的错误图
        .cache(Cache.ALL) // 缓存类型，默认为Cache.ALL（缓存图片和图片大小信息和文本样式信息）
        .imageGetter(yourImageGetter) // 设置图片加载器，默认为DefaultImageGetter，使用okhttp实现
+       .imageDownloader(yourImageDownloader) // 设置DefaultImageGetter的图片下载器
        .bind(tag) // 绑定richText对象到某个object上，方便后面的清理
        .done(callback) // 解析完成回调
        .into(textView); // 设置目标TextView
